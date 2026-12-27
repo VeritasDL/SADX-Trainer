@@ -398,7 +398,7 @@
             this.metroCheckBox7.AutoSize = true;
             this.metroCheckBox7.Location = new System.Drawing.Point(3, 22);
             this.metroCheckBox7.Name = "metroCheckBox7";
-            this.metroCheckBox7.Size = new System.Drawing.Size(94, 15);
+            this.metroCheckBox7.Size = new System.Drawing.Size(95, 15);
             this.metroCheckBox7.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox7.TabIndex = 21;
             this.metroCheckBox7.Text = "L1 To Levitate";
@@ -416,7 +416,7 @@
             this.metroTabControl1.Controls.Add(this.metroTabPage2);
             this.metroTabControl1.Location = new System.Drawing.Point(15, 165);
             this.metroTabControl1.Name = "metroTabControl1";
-            this.metroTabControl1.SelectedIndex = 1;
+            this.metroTabControl1.SelectedIndex = 0;
             this.metroTabControl1.Size = new System.Drawing.Size(822, 462);
             this.metroTabControl1.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroTabControl1.TabIndex = 22;
@@ -509,7 +509,7 @@
             this.metroCheckBox10.AutoSize = true;
             this.metroCheckBox10.Location = new System.Drawing.Point(3, 41);
             this.metroCheckBox10.Name = "metroCheckBox10";
-            this.metroCheckBox10.Size = new System.Drawing.Size(84, 15);
+            this.metroCheckBox10.Size = new System.Drawing.Size(85, 15);
             this.metroCheckBox10.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox10.TabIndex = 25;
             this.metroCheckBox10.Text = "Y For Turbo";
@@ -637,7 +637,7 @@
             this.metroCheckBox15.AutoSize = true;
             this.metroCheckBox15.Location = new System.Drawing.Point(17, 37);
             this.metroCheckBox15.Name = "metroCheckBox15";
-            this.metroCheckBox15.Size = new System.Drawing.Size(45, 15);
+            this.metroCheckBox15.Size = new System.Drawing.Size(46, 15);
             this.metroCheckBox15.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox15.TabIndex = 50;
             this.metroCheckBox15.Text = "Tails";
@@ -1267,7 +1267,7 @@
             this.metroCheckBox36.AutoSize = true;
             this.metroCheckBox36.Location = new System.Drawing.Point(195, 32);
             this.metroCheckBox36.Name = "metroCheckBox36";
-            this.metroCheckBox36.Size = new System.Drawing.Size(113, 15);
+            this.metroCheckBox36.Size = new System.Drawing.Size(115, 15);
             this.metroCheckBox36.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox36.TabIndex = 133;
             this.metroCheckBox36.Text = "Move Task To Me";
@@ -2104,7 +2104,7 @@
             this.metroCheckBox42.CausesValidation = false;
             this.metroCheckBox42.Location = new System.Drawing.Point(14, 14);
             this.metroCheckBox42.Name = "metroCheckBox42";
-            this.metroCheckBox42.Size = new System.Drawing.Size(101, 15);
+            this.metroCheckBox42.Size = new System.Drawing.Size(102, 15);
             this.metroCheckBox42.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox42.TabIndex = 56;
             this.metroCheckBox42.Text = "Lock Held Task";
@@ -2192,7 +2192,7 @@
             this.metroCheckBox35.AutoSize = true;
             this.metroCheckBox35.Location = new System.Drawing.Point(0, 43);
             this.metroCheckBox35.Name = "metroCheckBox35";
-            this.metroCheckBox35.Size = new System.Drawing.Size(113, 15);
+            this.metroCheckBox35.Size = new System.Drawing.Size(115, 15);
             this.metroCheckBox35.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox35.TabIndex = 98;
             this.metroCheckBox35.Text = "Move Task To Me";
@@ -2820,7 +2820,7 @@
             this.metroCheckBox37.AutoSize = true;
             this.metroCheckBox37.Location = new System.Drawing.Point(3, 153);
             this.metroCheckBox37.Name = "metroCheckBox37";
-            this.metroCheckBox37.Size = new System.Drawing.Size(144, 15);
+            this.metroCheckBox37.Size = new System.Drawing.Size(143, 15);
             this.metroCheckBox37.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox37.TabIndex = 44;
             this.metroCheckBox37.Text = "\"\'?\' Ring Box Always 40";
@@ -2846,7 +2846,7 @@
             this.metroCheckBox32.AutoSize = true;
             this.metroCheckBox32.Location = new System.Drawing.Point(3, 112);
             this.metroCheckBox32.Name = "metroCheckBox32";
-            this.metroCheckBox32.Size = new System.Drawing.Size(111, 15);
+            this.metroCheckBox32.Size = new System.Drawing.Size(112, 15);
             this.metroCheckBox32.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox32.TabIndex = 41;
             this.metroCheckBox32.Text = "Tails Can Play EC";
@@ -2871,7 +2871,7 @@
             this.metroCheckBox23.AutoSize = true;
             this.metroCheckBox23.Location = new System.Drawing.Point(3, 70);
             this.metroCheckBox23.Name = "metroCheckBox23";
-            this.metroCheckBox23.Size = new System.Drawing.Size(144, 15);
+            this.metroCheckBox23.Size = new System.Drawing.Size(146, 15);
             this.metroCheckBox23.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox23.TabIndex = 29;
             this.metroCheckBox23.Text = "Walk Thru Most Things";
@@ -2943,7 +2943,7 @@
             this.metroCheckBox13.AutoSize = true;
             this.metroCheckBox13.Location = new System.Drawing.Point(3, 49);
             this.metroCheckBox13.Name = "metroCheckBox13";
-            this.metroCheckBox13.Size = new System.Drawing.Size(135, 15);
+            this.metroCheckBox13.Size = new System.Drawing.Size(136, 15);
             this.metroCheckBox13.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox13.TabIndex = 31;
             this.metroCheckBox13.Text = "Inf Under Water Time";
@@ -2956,7 +2956,7 @@
             this.metroCheckBox12.AutoSize = true;
             this.metroCheckBox12.Location = new System.Drawing.Point(3, 28);
             this.metroCheckBox12.Name = "metroCheckBox12";
-            this.metroCheckBox12.Size = new System.Drawing.Size(118, 15);
+            this.metroCheckBox12.Size = new System.Drawing.Size(119, 15);
             this.metroCheckBox12.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroCheckBox12.TabIndex = 30;
             this.metroCheckBox12.Text = "Infinite Tails Flight";
@@ -3023,7 +3023,7 @@
             this.metroLabel50.Size = new System.Drawing.Size(134, 19);
             this.metroLabel50.Style = MetroFramework.MetroColorStyle.Teal;
             this.metroLabel50.TabIndex = 41;
-            this.metroLabel50.Text = "Version 3.1 Public";
+            this.metroLabel50.Text = "Version 3.3.1 Public";
             this.metroLabel50.Theme = MetroFramework.MetroThemeStyle.Dark;
             this.metroLabel50.Click += new System.EventHandler(this.MetroLabel50_Click);
             this.metroLabel50.MouseHover += new System.EventHandler(this.MetroLabel50_MouseHover);

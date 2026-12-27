@@ -446,11 +446,11 @@ namespace SADX_Trainer
             int KillPlanesPrt = process.ReadInt32(0x0044AF32);
             if (metroCheckBox27.Checked && process.ReadByte(KillPlanesPrt) == 0xFF) //Render Kill Planes
             {
-                process.Write(KillPlanesPrt, 0x00);
+                process.Write(KillPlanesPrt, (byte)0x00);
             }
             else if (!metroCheckBox27.Checked && process.ReadByte(KillPlanesPrt) == 0x00)
             {
-                process.Write(KillPlanesPrt, 0xFF);
+                process.Write(KillPlanesPrt, (byte)0xFF);
             }
             CurrentStatus = (StatusIDs)process.ReadByte(0x03B22DE4);
             CurrentChar = (CharIDs)process.ReadByte(0x03B2A2FD);
