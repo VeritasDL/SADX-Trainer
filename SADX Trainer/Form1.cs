@@ -124,7 +124,8 @@ using System.IO;
 //fixed Gamma Save file reset trigger when doing glitched route (10/16/2021)
 //added button to reset Gamma Save once you've completed HotShelter (10/16/2021)
 
-
+//2026 Bug Fix
+//Updated The Render Kill Planes Code to work with newest Debug Mod, bug was reported by MiKarapace
 
 
 
@@ -443,13 +444,13 @@ namespace SADX_Trainer
             }
             //player collision end
             int KillPlanesPrt = process.ReadInt32(0x0044AF32);
-            if (metroCheckBox27.Checked && process.ReadInt32(KillPlanesPrt) == 0x000000FF) //Render Kill Planes
+            if (metroCheckBox27.Checked && process.ReadByte(KillPlanesPrt) == 0xFF) //Render Kill Planes
             {
-                process.Write(KillPlanesPrt, 0x00000000);
+                process.Write(KillPlanesPrt, 0x00);
             }
-            else if (!metroCheckBox27.Checked && process.ReadInt32(KillPlanesPrt) == 0x00000000)
+            else if (!metroCheckBox27.Checked && process.ReadByte(KillPlanesPrt) == 0x00)
             {
-                process.Write(KillPlanesPrt, 0x000000FF);
+                process.Write(KillPlanesPrt, 0xFF);
             }
             CurrentStatus = (StatusIDs)process.ReadByte(0x03B22DE4);
             CurrentChar = (CharIDs)process.ReadByte(0x03B2A2FD);
